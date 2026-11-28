@@ -1,1 +1,329 @@
+ 
 
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leerlingdashboard | RekenAcademie Starke</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f6f4;
+  color: #26352e;
+}
+
+header {
+  background: #173f35;
+  color: white;
+  padding: 20px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+header h1 {
+  font-size: 22px;
+}
+
+header span {
+  color: #e7c56c;
+}
+
+.container {
+  display: flex;
+  min-height: 85vh;
+}
+
+.sidebar {
+  background: white;
+  width: 230px;
+  padding: 25px 18px;
+  border-right: 1px solid #e3e9e5;
+}
+
+.sidebar h3 {
+  color: #173f35;
+  margin-bottom: 20px;
+}
+
+.sidebar a {
+  display: block;
+  color: #40544a;
+  text-decoration: none;
+  padding: 13px;
+  margin-bottom: 7px;
+  border-radius: 8px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  background: #e5f0e8;
+  color: #173f35;
+  font-weight: bold;
+}
+
+main {
+  flex: 1;
+  padding: 35px;
+  min-width: 0;
+}
+
+.welcome {
+  background: linear-gradient(120deg, #e4f0e7, #f8edcf);
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 28px;
+}
+
+.welcome h2 {
+  color: #173f35;
+  margin-bottom: 8px;
+}
+
+.section-title {
+  margin-bottom: 17px;
+  color: #173f35;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: white;
+  padding: 23px;
+  border-radius: 13px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+  color: #173f35;
+  margin: 12px 0 8px;
+}
+
+.icon {
+  font-size: 30px;
+}
+
+.progress {
+  background: #e7ece8;
+  height: 10px;
+  border-radius: 10px;
+  margin-top: 12px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  background: #d6a83f;
+  height: 100%;
+  border-radius: 10px;
+}
+
+button {
+  background: #173f35;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 14px;
+}
+
+button:hover {
+  background: #285e4e;
+}
+
+.lesson {
+  background: white;
+  padding: 20px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #173f35;
+  color: white;
+}
+
+@media(max-width: 700px) {
+  .container {
+    display: block;
+  }
+
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .sidebar a {
+    display: inline-block;
+  }
+
+  main {
+    padding: 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>RekenAcademie <span>Starke</span></h1>
+  <div>Leerlingomgeving</div>
+</header>
+
+<div class="container">
+
+<aside class="sidebar">
+  <h3>Mijn leeromgeving</h3>
+  <a href="#dashboard" class="active">🏠 Dashboard</a>
+  <a href="#lessen">📚 Mijn lessen</a>
+  <a href="#oefeningen">✏️ Oefeningen</a>
+  <a href="#voortgang">📊 Mijn voortgang</a>
+  <a href="#aijuf">🤖 AI-juf</a>
+  <a href="#profiel">👤 Mijn profiel</a>
+</aside>
+
+<main>
+
+<section class="welcome" id="dashboard">
+  <h2>Welkom, leerling! 👋</h2>
+  <p>Fijn dat je er bent. Vandaag is een nieuwe kans om iets te leren!</p>
+  <p><strong>Slim rekenen = slim beslissen.</strong></p>
+</section>
+
+<h2 class="section-title">Mijn overzicht</h2>
+
+<div class="cards">
+
+  <div class="card">
+    <div class="icon">📚</div>
+    <h3>Mijn lessen</h3>
+    <p>Ontdek je lessen en leer nieuwe vaardigheden.</p>
+    <button onclick="location.href='#lessen'">Bekijk lessen</button>
+  </div>
+
+  <div class="card">
+    <div class="icon">✏️</div>
+    <h3>Oefeningen</h3>
+    <p>Oefen en test wat je al hebt geleerd.</p>
+    <button onclick="location.href='#oefeningen'">Start oefenen</button>
+  </div>
+
+  <div class="card">
+    <div class="icon">🏆</div>
+    <h3>Mijn voortgang</h3>
+    <p>Bekijk je leerdoelen en resultaten.</p>
+    <button onclick="location.href='#voortgang'">Bekijk voortgang</button>
+  </div>
+
+</div>
+
+<section id="lessen">
+  <h2 class="section-title">📚 Mijn lessen</h2>
+
+  <div class="cards">
+    <div class="card">
+      <div class="icon">🔢</div>
+      <h3>Rekenen</h3>
+      <p>Getallen, tafels, breuken en meten.</p>
+      <button onclick="alert('De rekenlessen worden binnenkort toegevoegd!')">Open les</button>
+    </div>
+
+    <div class="card">
+      <div class="icon">📖</div>
+      <h3>Taal</h3>
+      <p>Lezen, schrijven, spelling en taal.</p>
+      <button onclick="alert('De taallessen worden binnenkort toegevoegd!')">Open les</button>
+    </div>
+
+    <div class="card">
+      <div class="icon">🧠</div>
+      <h3>Denken en ontdekken</h3>
+      <p>Ontwikkel je kennis met leuke opdrachten.</p>
+      <button onclick="alert('Deze lessen worden binnenkort toegevoegd!')">Open les</button>
+    </div>
+  </div>
+</section>
+
+<section id="oefeningen">
+  <h2 class="section-title">✏️ Mijn oefeningen</h2>
+  <div class="lesson">
+    <div>
+      <strong>Rekenoefening</strong>
+      <p>Oefen met optellen en aftrekken.</p>
+    </div>
+    <button onclick="alert('De oefeningen worden binnenkort toegevoegd!')">Start</button>
+  </div>
+
+  <div class="lesson">
+    <div>
+      <strong>Taalquiz</strong>
+      <p>Test je spelling en woordenschat.</p>
+    </div>
+    <button onclick="alert('De quiz wordt binnenkort toegevoegd!')">Start</button>
+  </div>
+</section>
+
+<section id="voortgang">
+  <h2 class="section-title">📊 Mijn voortgang</h2>
+  <div class="card">
+    <h3>Mijn leerontwikkeling</h3>
+    <p>Rekenen – nog geen resultaten</p>
+    <div class="progress"><div class="progress-bar" style="width:0%"></div></div>
+    <p>Taal – nog geen resultaten</p>
+    <div class="progress"><div class="progress-bar" style="width:0%"></div></div>
+    <p><small>Je resultaten verschijnen hier zodra je oefeningen maakt.</small></p>
+  </div>
+</section>
+
+<section id="aijuf">
+  <h2 class="section-title">🤖 Mijn AI-juf</h2>
+  <div class="card">
+    <h3>Jouw digitale leerhulp</h3>
+    <p>De AI-juf gaat je helpen met uitleg, voorbeelden en oefeningen.</p>
+    <button onclick="alert('De AI-juf wordt in een volgende ontwikkelfase aangesloten.')">Binnenkort beschikbaar</button>
+  </div>
+</section>
+
+<section id="profiel">
+  <h2 class="section-title">👤 Mijn profiel</h2>
+  <div class="card">
+    <p><strong>Naam:</strong> Leerling</p>
+    <p><strong>Leerjaar:</strong> Nog niet ingesteld</p>
+    <p><strong>Leeromgeving:</strong> RekenAcademie Starke</p>
+    <p><small>Persoonlijke leerlingprofielen worden later toegevoegd.</small></p>
+  </div>
+</section>
+
+</main>
+</div>
+
+<footer>
+  <p>RekenAcademie Starke | Slim rekenen = slim beslissen</p>
+  <p>© 2026</p>
+</footer>
+
+</body>
+</html>
